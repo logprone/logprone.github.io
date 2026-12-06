@@ -12,6 +12,7 @@
   --muted:light-dark(#555555,#a3a39c);
   --rule:light-dark(#111111,#5a5a55);
   --hi:light-dark(#eaf8c6,#26300f);
+  --hover:light-dark(#c6ec5f,#56701a);
   --sans:"Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
   --tag:"Cormorant Unicase","Cormorant Garamond",Georgia,serif;
 }
@@ -21,7 +22,7 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:300 19px/1.4 var(--sans);overflow-x:clip}
 a{color:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-a:hover{background:var(--hi)}
+a:hover{background:var(--hover);color:var(--ink);box-decoration-break:clone;-webkit-box-decoration-break:clone}
 a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 p{margin:0 0 1em}p:last-child{margin-bottom:0}
 b,strong{font-weight:500}
@@ -29,7 +30,6 @@ b,strong{font-weight:500}
 /* top bar */
 .top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:6px 20px}
 .mark{display:flex;align-items:center;gap:14px;text-decoration:none;font-weight:400;font-size:20px}
-.mark:hover{background:none}
 .nav{display:flex;flex-wrap:wrap;gap:0 18px;font-size:17px}
 .nav a{text-decoration:none;padding:10px 0}
 .nav a[aria-current=page]{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}

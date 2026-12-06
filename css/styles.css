@@ -69,6 +69,7 @@ article{font-size:20px;line-height:1.55;max-width:38em}
   .hello>.hi{grid-column:1/-1}
   .row,.row.wide{grid-template-columns:minmax(0,1fr);min-height:0}
   .row>*:first-child{padding-bottom:10px}
+  .grid>[aria-hidden]:empty{display:none}
   .side .stick{position:static}
 }
 @media(max-width:560px){

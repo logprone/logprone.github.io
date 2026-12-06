@@ -15,6 +15,7 @@ A plain HTML blog served by GitHub Pages. No build step.
 ## Layout
 
 - `index.html`: home page
+- `about/`, `made/`: About me and Things I made (placeholders for now)
 - `posts/`: writing
 - `summaries/`: book notes
 - `apps/`, `things/`: the "Apps I use" and "Things I use" lists

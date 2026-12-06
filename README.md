@@ -6,13 +6,7 @@ A plain HTML blog served by GitHub Pages. No build step.
 
 1. Copy `_drafts/post-template.html` to `posts/your-post-slug.html`.
 2. Change the `<title>`, the description, the `<h1>`, the date and the paragraphs.
-3. Add a line for it at the top of the list in `posts/index.html` and on the home page (`index.html`):
-
-   ```html
-   <li><time datetime="2026-12-06">Dec 6, 2026</time><a href="posts/your-post-slug.html">Post title</a></li>
-   ```
-
-   In `posts/index.html` the link is `your-post-slug.html` (no `posts/`), and a new year gets its own `<h2>`.
+3. Add a row for it near the top of `posts/index.html` and of the home page (`index.html`), right under the first section. Copy an existing `<section class="grid row">` block and change the title, tags, link and opening lines. In `posts/index.html` links start with `../posts/`; on the home page they start with `posts/`.
 4. Commit and push to `main`. The site updates in a minute or two.
 
 `_drafts/` is not published, so drafts can live there.

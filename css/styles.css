@@ -39,6 +39,15 @@ b,strong{font-weight:500}
 .grid>*{box-shadow:inset 1px 1px 0 var(--rule);padding:19px 20px 22px 21px}
 .hello{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 .hello>.hi{background:var(--hi)}
+/* each page tints its first box in its own soft colour */
+.p-home{--tint:var(--hi)}
+.p-about{--tint:light-dark(#fde3cf,#3a2416)}
+.p-posts{--tint:light-dark(#d9e9f7,#172a3b)}
+.p-made{--tint:light-dark(#e6dcf7,#2a2140)}
+.p-summaries{--tint:light-dark(#f3e7c4,#352c12)}
+.p-apps{--tint:light-dark(#f8dbe4,#3b1a26)}
+.p-things{--tint:light-dark(#d3f0ea,#12322c)}
+main>.grid:first-child>:first-child{background:var(--tint,transparent)}
 .row{grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:300px}
 .row.wide{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
 .cells{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}

@@ -39,7 +39,7 @@ b,strong{font-weight:500}
 /* the ruled grid: every cell draws its own top and left line; the grid hides the outer left one */
 .grid{display:grid;margin-left:-1px}
 .grid>*{box-shadow:inset 1px 1px 0 var(--rule);padding:19px 20px 22px 21px}
-.hello{grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,2fr)}
+.hello{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 .hello>.hi{background:var(--hi)}
 .row{grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:300px}
 .row.wide{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}

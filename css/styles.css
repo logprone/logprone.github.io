@@ -43,6 +43,7 @@ b,strong{font-weight:500}
 .p-home{--tint:var(--hi)}
 .p-about{--tint:light-dark(#fde3cf,#3a2416)}
 .p-posts{--tint:light-dark(#d9e9f7,#172a3b)}
+.p-travel{--tint:light-dark(#fbf0a8,#363110)}
 .p-made{--tint:light-dark(#e6dcf7,#2a2140)}
 .p-summaries{--tint:light-dark(#f3e7c4,#352c12)}
 .p-apps{--tint:light-dark(#f8dbe4,#3b1a26)}

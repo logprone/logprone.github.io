@@ -16,8 +16,8 @@ A plain HTML blog served by GitHub Pages. No build step.
 
 - `index.html`: home page
 - `about/`, `made/`: About me and Things I made (placeholders for now)
-- `posts/`: writing
-- `summaries/`: book notes
+- `posts/`: posts
+- `travel/`: Travelogues (placeholder for now)
 - `apps/`, `things/`: the "Apps I use" and "Things I use" lists
 - `css/styles.css`: all the styling, with light and dark modes
 - The 2023 URLs (`posts/postMain.html` and friends) redirect to the new pages.

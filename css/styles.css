@@ -48,7 +48,7 @@ b,strong{font-weight:500}
 .p-apps{--tint:light-dark(#f8dbe4,#3b1a26)}
 .p-things{--tint:light-dark(#d3f0ea,#12322c)}
 main>.grid:first-child>:first-child{background:var(--tint,transparent)}
-.row{grid-template-columns:minmax(0,3fr) minmax(0,2fr);min-height:300px}
+.row{grid-template-columns:minmax(0,3fr) minmax(0,2fr)}
 .row.wide{grid-template-columns:minmax(0,2fr) minmax(0,3fr)}
 .cells{grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
 
